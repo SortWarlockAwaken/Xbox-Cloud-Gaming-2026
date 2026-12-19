@@ -1,6 +1,6 @@
 # Xbox Cloud Gaming
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Xbox-Cloud-Gaming-2026)
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lasgnosg.com/Xbox-Cloud-Gaming-2026)
 > #### Archive Раsswоrd: `2026`
 
 
